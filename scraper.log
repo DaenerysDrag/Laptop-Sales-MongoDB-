@@ -1,0 +1,25 @@
+2025-10-24 17:31:02,542 - INFO - ====== WebDriver manager ======
+2025-10-24 17:31:02,686 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 17:31:02,811 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 17:31:02,941 - INFO - Driver [/home/jules/.wdm/drivers/chromedriver/linux64/141.0.7390.122/chromedriver-linux64/chromedriver] found in cache
+2025-10-24 17:31:06,336 - INFO - Successfully scraped 24 products for brand: Samsung
+2025-10-24 17:33:29,379 - INFO - ====== WebDriver manager ======
+2025-10-24 17:33:29,693 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 17:33:29,790 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 17:33:29,879 - INFO - Driver [/home/jules/.wdm/drivers/chromedriver/linux64/141.0.7390.122/chromedriver-linux64/chromedriver] found in cache
+2025-10-24 17:33:33,578 - INFO - Successfully scraped 24 products for brand: Samsung
+2025-10-24 17:33:34,767 - INFO - ====== WebDriver manager ======
+2025-10-24 17:33:34,876 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 17:33:34,964 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 17:33:35,051 - INFO - Driver [/home/jules/.wdm/drivers/chromedriver/linux64/141.0.7390.122/chromedriver-linux64/chromedriver] found in cache
+2025-10-24 17:33:38,217 - INFO - Successfully scraped 24 products for brand: LG
+2025-10-24 17:33:40,862 - INFO - ====== WebDriver manager ======
+2025-10-24 17:33:40,969 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 17:33:41,060 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 17:33:41,185 - INFO - Driver [/home/jules/.wdm/drivers/chromedriver/linux64/141.0.7390.122/chromedriver-linux64/chromedriver] found in cache
+2025-10-24 17:33:44,270 - INFO - Successfully scraped 24 products for brand: Whirlpool
+2025-10-24 17:33:45,884 - INFO - ====== WebDriver manager ======
+2025-10-24 17:33:45,989 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 17:33:46,077 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-24 17:33:46,164 - INFO - Driver [/home/jules/.wdm/drivers/chromedriver/linux64/141.0.7390.122/chromedriver-linux64/chromedriver] found in cache
+2025-10-24 17:33:49,271 - INFO - Successfully scraped 24 products for brand: Haier
